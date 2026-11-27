@@ -76,8 +76,6 @@ Le Shell utilise St et Clutter, pas GTK. Pour un sélecteur, confirmez toujours 
 - [GNOME Shell 51 : diagnostic, débogage et performances des extensions](68-diagnostic-debugging-performances-extensions.md)
 - [GNOME Shell 51 : accessibilité, traductions et internationalisation des extensions](69-accessibilite-traductions-internationalisation.md)
 - [GNOME Shell 51 : changements d'API et portage des extensions](70-api-changements-portage-extensions-shell-51.md)
-- [GNOME Shell 51 : indicateurs, menus et réglages rapides des extensions](71-indicateurs-menus-reglages-rapides-extensions.md)
-- [GNOME Shell 51 : D-Bus, services et communication interprocessus](72-dbus-services-communication-interprocessus-extensions.md)
 
 GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut charger ses propres styles ou dessiner certains composants sans exposer de sélecteur utilisable par un thème global.
 
@@ -101,6 +99,8 @@ GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut ch
 - [Décorations CSD et SSD : Wayland, X11 et Xwayland](45-decorations-csd-ssd-wayland-x11.md)
 - [Développer une extension GNOME Shell 51](29-developper-extension-shell.md)
 - [Thématisation des extensions GNOME Shell](39-thematisation-extensions-shell.md)
+- [GNOME Shell 51 : indicateurs, menus et réglages rapides des extensions](71-indicateurs-menus-reglages-rapides-extensions.md)
+- [GNOME Shell 51 : D-Bus, services et communication interprocessus](72-dbus-services-communication-interprocessus-extensions.md)
 - [Thèmes GNOME et applications Flatpak](37-flatpak-themes-sandbox.md)
 - [Accessibilité, mouvement, langue et densité](08-accessibilite.md)
 
