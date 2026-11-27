@@ -19,7 +19,7 @@ Les chapitres courts de synthèse introduisent un domaine. Lorsqu'un chapitre ap
 
 Les numéros présents dans les noms de fichiers sont des identifiants documentaires historiques, pas un ordre de lecture ni une numérotation continue. Plusieurs fichiers portant le même préfixe traitent de sujets distincts : par exemple, le chapitre `02-css-debutant` enseigne les bases du CSS, tandis que `02-gnome-shell` décrit l'architecture et les composants du Shell. Les numéros 35 et 36 ne correspondent actuellement à aucun chapitre ; leur absence ne signale pas un contenu manquant dans le parcours. Les liens et les rubriques de ce sommaire, et non les préfixes, définissent l'ordre de lecture.
 
-Les chapitres 42 et 48 sont également complémentaires : le premier traite des variables CSS, des requêtes de média et des variantes GTK 4.23 ; le second sert de référence comparative entre les propriétés CSS de GTK 4.23 et celles du moteur St de GNOME Shell.
+Les chapitres 42 et 48 sont également complémentaires : le chapitre 42 traite des variables CSS, des requêtes de média et des variantes GTK 4.23 ; le chapitre 48 sert de référence comparative entre les propriétés CSS de GTK 4.23 et celles du moteur St de GNOME Shell.
 
 ## 1. Parcours débutant
 
@@ -68,6 +68,7 @@ Le Shell utilise St et Clutter, pas GTK. Pour un sélecteur, confirmez toujours 
 - [GNOME Shell 51 : tests automatisés du moteur CSS St](60-tests-automatises-theme-gnome-shell-st.md)
 - [GNOME Shell 51 : tests de compatibilité des extensions et de leurs styles](61-tests-compatibilite-extensions-shell-51.md)
 - [GNOME Shell 51 : tests de non-régression du cycle de vie des extensions](62-tests-non-regression-cycle-vie-extensions.md)
+- [GNOME Shell 51 : tests de performance et de stabilité des extensions](63-tests-performance-stabilite-extensions.md)
 
 GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut charger ses propres styles ou dessiner certains composants sans exposer de sélecteur utilisable par un thème global.
 
@@ -96,7 +97,7 @@ GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut ch
 
 Les paramètres GSettings ne sont pas des propriétés CSS. Les extensions peuvent ajouter leurs propres acteurs et feuilles de style. GDM et les décorations système sont des cibles distinctes du thème utilisateur.
 
-Pour les extensions, suivez un ordre progressif : le chapitre 07 présente leur rôle, leur cycle de vie et leur diagnostic ; le chapitre 29 détaille le développement d'une extension complète ; le chapitre 39 traite spécifiquement de la thématisation des extensions existantes. Ces trois chapitres sont complémentaires et ne décrivent pas trois mécanismes concurrents.
+Pour les extensions, suivez un ordre progressif : le chapitre 07 présente leur rôle, leur cycle de vie et leur diagnostic ; le chapitre 29 détaille le développement d'une extension complète ; le chapitre 39 traite spécifiquement de la thématisation des extensions existantes. Les chapitres 61 à 63 complètent ce parcours par les tests de compatibilité, de cycle de vie, de performance et de stabilité.
 
 ## 6. Effets visuels avancés et rendu
 
@@ -158,6 +159,6 @@ Le manuel couvre les familles de composants natifs documentées pour GNOME Shell
 
 Il ne peut pas garantir la modification de chaque widget personnalisé de chaque application tierce. Certains composants sont dessinés par l'application, contrôlés par le compositeur ou protégés dans un contexte système. Ces limites sont indiquées afin de ne pas présenter une prise en charge inexistante comme une fonctionnalité du thème.
 
-## 10. Formats exportés
+## 11. Formats exportés
 
 Le PDF et l'EPUB sont générés à partir des chapitres Markdown et des captures locales. Le script d'export vérifie la présence des sources déclarées. La CI vérifie également l'intégration des chapitres, les images locales et les règles de formatage.
