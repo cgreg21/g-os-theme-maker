@@ -39,6 +39,7 @@ SOURCE_FILES=(
   docs/gnome-51/58-gtk-inspector-diagnostic-css-tests-visuels.md
   docs/gnome-51/59-automatisation-tests-themes-gtk.md
   docs/gnome-51/60-tests-automatises-theme-gnome-shell-st.md
+  docs/gnome-51/61-tests-compatibilite-extensions-shell-51.md
   docs/gnome-51/06-icones-curseurs-polices-fonds.md
   docs/gnome-51/22-ressources-icones-curseurs-polices-fonds-sons.md
   docs/gnome-51/32-themes-icones-freedesktop-detail.md
