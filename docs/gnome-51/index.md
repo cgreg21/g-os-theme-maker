@@ -107,6 +107,7 @@ GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut ch
 - [GNOME Shell 51 : gestes, contrôleurs d'événements et interactions tactiles](76-gestes-controleurs-evenements-interactions-tactiles.md)
 - [GNOME Shell 51 : gestion des fenêtres et espaces de travail dans les extensions](77-gestion-fenetres-espaces-travail-extensions.md)
 - [GNOME Shell 51 : moniteurs, géométrie et changements d'affichage](78-moniteurs-geometrie-changements-affichage-extensions.md)
+- [GNOME Shell 51 : notifications et intégration au centre de notifications](79-notifications-message-tray-centre-notifications-extensions.md)
 - [Thèmes GNOME et applications Flatpak](37-flatpak-themes-sandbox.md)
 - [Accessibilité, mouvement, langue et densité](08-accessibilite.md)
 
