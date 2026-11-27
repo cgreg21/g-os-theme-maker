@@ -12,6 +12,7 @@ SOURCE_FILES=(
   docs/gnome-51/93-gio-presentation-generale.md
   docs/gnome-51/94-gobject-systeme-types-partie-1.md
   docs/gnome-51/95-gobject-systeme-types-partie-2.md
+  docs/gnome-51/96-gobject-classe-base-construction-gestion-memoire.md
   docs/gnome-51/00-bien-demarrer.md
   docs/gnome-51/01-architecture.md
   docs/gnome-51/01-creer-premier-theme.md
