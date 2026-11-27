@@ -39,7 +39,7 @@ Les pages individuelles peuvent afficher une version différente. La page « Wri
 - Writing GLib Applications — traduction intégrale au chapitre 104, à relire (page source : 2.90.0)
 - Support and Bug Reports — traduction intégrale au chapitre 108, à relire (page source : 2.91.0)
 - GVariant Format Strings — traduction française au chapitre 109, à relire (page source : 2.91.0)
-- GVariant Text Format — À traduire
+- GVariant Text Format — traduction française au chapitre 110, à relire (page source : 2.91.0)
 - Character Set Conversions — À traduire
 - Internationalization — À traduire
 - String Utilities — À traduire
