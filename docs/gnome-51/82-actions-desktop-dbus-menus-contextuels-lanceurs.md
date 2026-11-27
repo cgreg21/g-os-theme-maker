@@ -50,14 +50,15 @@ Les actions doivent être pertinentes depuis un lanceur, indépendamment de l'é
 Le chapitre 81 a présenté `Shell.App` et le catalogue d'applications. L'objet `Shell.App` fournit ici le `GDesktopAppInfo` associé au fichier desktop.
 
 ```js
-const appInfo = app.get_app_info();
+function logDesktopActions(app) {
+    const appInfo = app.get_app_info();
+    if (!appInfo)
+        return;
 
-if (!appInfo)
-    return;
-
-for (const actionName of appInfo.list_actions()) {
-    const label = appInfo.get_action_name(actionName);
-    log(`${actionName}: ${label}`);
+    for (const actionName of appInfo.list_actions()) {
+        const label = appInfo.get_action_name(actionName);
+        log(`${actionName}: ${label}`);
+    }
 }
 ```
 
