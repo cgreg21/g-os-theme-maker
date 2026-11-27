@@ -49,6 +49,7 @@ SOURCE_FILES=(
   docs/gnome-51/68-diagnostic-debugging-performances-extensions.md
   docs/gnome-51/69-accessibilite-traductions-internationalisation.md
   docs/gnome-51/70-api-changements-portage-extensions-shell-51.md
+  docs/gnome-51/71-indicateurs-menus-reglages-rapides-extensions.md
   docs/gnome-51/06-icones-curseurs-polices-fonds.md
   docs/gnome-51/22-ressources-icones-curseurs-polices-fonds-sons.md
   docs/gnome-51/32-themes-icones-freedesktop-detail.md
