@@ -41,7 +41,7 @@ Les pages individuelles peuvent afficher une version différente. La page « Wri
 - GVariant Format Strings — traduction française au chapitre 109, à relire (page source : 2.91.0)
 - GVariant Text Format — traduction française au chapitre 110, à relire (page source : 2.91.0)
 - Character Set Conversions — traduction française au chapitre 111, à relire (page source : 2.90.0)
-- Internationalization — À traduire
+- Internationalization — traduction française au chapitre 112, à relire (page source : 2.91.0)
 - String Utilities — À traduire
 - Basic Types — À traduire
 - Macros — À traduire
