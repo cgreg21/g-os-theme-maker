@@ -53,6 +53,7 @@ SOURCE_FILES=(
   docs/gnome-51/72-dbus-services-communication-interprocessus-extensions.md
   docs/gnome-51/73-fournisseurs-recherche-vue-activites-extensions.md
   docs/gnome-51/74-conception-preferences-gtk4-libadwaita.md
+  docs/gnome-51/75-raccourcis-clavier-keybindings-extensions.md
   docs/gnome-51/06-icones-curseurs-polices-fonds.md
   docs/gnome-51/22-ressources-icones-curseurs-polices-fonds-sons.md
   docs/gnome-51/32-themes-icones-freedesktop-detail.md
