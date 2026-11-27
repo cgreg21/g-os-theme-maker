@@ -133,6 +133,19 @@ La liste des classes, structures, énumérations, fonctions, macros et constante
 
 Le chapitre 100 est un guide technique existant. Il ne remplace pas la traduction de la page « Dynamic Loading of Modules » ni celle de toutes les pages API.
 
+## Manifeste API automatisé
+
+Le script `scripts/gi_docgen_inventory.py` produit un fichier JSON par namespace et version à partir des index `index.json` générés par GI-DocGen. Les URL des pages sont volontairement laissées non résolues jusqu'à vérification sur le site publié.
+
+Commande après génération des quatre index :
+
+```sh
+python scripts/gi_docgen_inventory.py --output-dir docs/gnome-51/inventaires/api \
+  GLib-2.0/index.json GObject-2.0/index.json Gio-2.0/index.json GModule-2.0/index.json
+```
+
+Les symboles sont triés de manière stable et chaque entrée porte un état de résolution de page et de traduction. Les index fournis déterminent le nombre de symboles ; aucune URL ni page manquante n'est inventée.
+
 ## Pages API à extraire pour chaque namespace
 
 L'extraction doit produire une entrée distincte pour chaque page réellement publiée par gi-docgen :

@@ -56,6 +56,21 @@ Les sections de génération comprennent les alias, bitfields, callbacks, classe
 
 Le fichier GIR doit correspondre exactement à la version retenue pour la bibliothèque. Il faut également fournir les chemins d'inclusion des GIR de dépendances lorsque la génération en a besoin.
 
+## Automatiser le manifeste des symboles
+
+Le script `scripts/gi_docgen_inventory.py` convertit les index GI-DocGen déjà générés en un manifeste JSON par namespace et version. Il conserve les champs du générateur, trie les symboles de façon stable et ajoute des états explicites pour les pages dont l'URL publiée n'a pas encore été vérifiée.
+
+Après avoir produit les index avec `gi-docgen gen-index`, lancer :
+
+```sh
+python scripts/gi_docgen_inventory.py --output-dir docs/gnome-51/inventaires/api \
+  GLib-2.0/index.json GObject-2.0/index.json Gio-2.0/index.json GModule-2.0/index.json
+```
+
+Le script ne fabrique pas d'URL à partir du nom des symboles : `source_page_url` reste à `null` et `page_status` à « à résoudre » jusqu'à vérification du fichier publié. Le statut de traduction reste « à traduire ». Les doublons de namespace/version et les index incomplets sont rejetés.
+
+Les manifestes sont des données de suivi, pas des traductions. Le comptage des symboles est exact pour les index fournis, mais il ne représente pas le nombre total de pages éditoriales et ne doit pas être présenté comme un pourcentage global de traduction.
+
 ## Limite importante : un symbole n'est pas une URL
 
 `index.json` fournit les noms et catégories nécessaires à l'inventaire des symboles, mais ne doit pas être traité comme une table universelle de chemins HTML. Le nom d'un symbole ne suffit pas toujours à reconstruire sans ambiguïté le nom du fichier publié.
