@@ -22,7 +22,9 @@ Aucun total de pages ni pourcentage de traduction n'est publié à ce stade : il
 - **Traduit** : traduction intégrale comparée à la page source.
 - **Bloqué** : source ou licence à clarifier.
 
-## GLib — 2.91.0
+## GLib — 2.91.0 (page d’accueil)
+
+Les pages individuelles peuvent afficher une version différente. La page « Writing GLib Applications » consultée pour le chapitre 104 affiche 2.90.0.
 
 - Namespace API : [GLib – 2.0](https://docs.gtk.org/glib/) — **À décomposer**.
 - Dépôt source : [GNOME/glib](https://gitlab.gnome.org/GNOME/glib/) — **Inventorié**.
@@ -34,7 +36,7 @@ Aucun total de pages ni pourcentage de traduction n'est publié à ce stade : il
 - Compiling GLib Applications — traduction française au chapitre 103, à relire
 - Cross-compiling the GLib package — À traduire
 - Running GLib Applications — À traduire
-- Writing GLib Applications — À traduire
+- Writing GLib Applications — traduction intégrale au chapitre 104, à relire (page source : 2.90.0)
 - Support and Bug Reports — À traduire
 - GVariant Format Strings — À traduire
 - GVariant Text Format — À traduire
