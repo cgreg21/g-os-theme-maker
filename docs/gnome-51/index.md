@@ -4,6 +4,12 @@ Ce manuel accompagne un débutant depuis ses premières notions jusqu'à la cré
 
 Les cibles sont distinguées explicitement : GNOME Shell 51.0, GTK 3.24, GTK 4 et Libadwaita. Les applications Qt, Electron et Flatpak sont abordées pour expliquer les frontières de la thématisation. Les sélecteurs internes du Shell et les détails CSS des widgets peuvent changer : les sources de la version testée restent la référence.
 
+## Documentation officielle de la plateforme GNOME
+
+- [Périmètre et méthode de traduction intégrale de la documentation GNOME](90-traduction-integrale-plateforme-gnome.md)
+
+Ce chantier couvre les bibliothèques, services, bindings, guides, tutoriels, spécifications et références API de la plateforme. Les versions et licences sont vérifiées par projet avant chaque traduction.
+
 ## Comment lire ce manuel
 
 Le manuel est organisé par objectifs plutôt que par une seule longue liste de chapitres.
