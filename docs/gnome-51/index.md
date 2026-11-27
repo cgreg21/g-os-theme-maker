@@ -112,6 +112,7 @@ GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut ch
 - [GNOME Shell 51 : catalogue des applications, activation et suivi des fenêtres](81-catalogue-applications-activation-suivi-fenetres.md)
 - [GNOME Shell 51 : actions desktop, actions D-Bus et menus contextuels](82-actions-desktop-dbus-menus-contextuels-lanceurs.md)
 - [GNOME Shell 51 : Dash, applications favorites et lanceurs dans la vue Activités](83-dash-favoris-lanceurs-vue-activites.md)
+- [GNOME Shell 51 : dossiers d’applications, catégories et organisation de la grille](84-dossiers-applications-categories-grille.md)
 - [Thèmes GNOME et applications Flatpak](37-flatpak-themes-sandbox.md)
 - [Accessibilité, mouvement, langue et densité](08-accessibilite.md)
 
