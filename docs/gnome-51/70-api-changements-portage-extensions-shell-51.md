@@ -23,13 +23,7 @@ Ces points ne signifient pas que toutes les extensions sont compatibles sans mod
 
 La méthode `disable()` doit terminer le nettoyage avant de rendre la main. GNOME Shell 51 signale une erreur si cette méthode est asynchrone.
 
-À éviter :
-
-```js
-async disable() {
-    await this._service.stop();
-}
-```
+Ne déclarez pas cette méthode avec le modificateur `async`. Un arrêt asynchrone doit être déclenché et suivi séparément, sans retarder le nettoyage synchrone exigé par le cycle de vie du Shell.
 
 Préférez un arrêt synchrone lorsque l'API le permet :
 
