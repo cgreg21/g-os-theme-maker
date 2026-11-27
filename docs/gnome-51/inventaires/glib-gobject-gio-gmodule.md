@@ -28,50 +28,48 @@ Aucun total de pages ni pourcentage de traduction n'est publié à ce stade : il
 
 ### Guides et pages thématiques repérés
 
-| Page source | État |
-| --- | --- |
-| Building GLib | À traduire |
-| Compiling GLib Applications | À traduire |
-| Cross-compiling the GLib package | À traduire |
-| Running GLib Applications | À traduire |
-| Writing GLib Applications | À traduire |
-| Support and Bug Reports | À traduire |
-| GVariant Format Strings | À traduire |
-| GVariant Text Format | À traduire |
-| Character Set Conversions | À traduire |
-| Internationalization | À traduire |
-| String Utilities | À traduire |
-| Basic Types | À traduire |
-| Macros | À traduire |
-| Conversion Macros | À traduire |
-| Automatic Cleanup | À traduire |
-| Memory Allocation | À traduire |
-| Memory Slices | À traduire |
-| Error Reporting | À traduire |
-| Message Logging | À traduire |
-| Warnings and Assertions | À traduire |
-| File Utilities | À traduire |
-| Hostname Utilities | À traduire |
-| Miscellaneous Utilities | À traduire |
-| The Main Event Loop | Partiellement couvert par les chapitres existants ; comparaison intégrale à faire |
-| Reference Counting | À traduire |
-| Testing Framework | À traduire |
-| Atomic Operations | À traduire |
-| Bounds-checking Integer Arithmetic | À traduire |
-| Threads | À traduire |
-| Spawning Processes | À traduire |
-| Random Numbers | À traduire |
-| Numerical Definitions | À traduire |
-| Simple XML Subset Parser | À traduire |
-| Base64 Encoding | À traduire |
-| Commandline Option Parser | À traduire |
-| Data Structures | Partiellement couvert par le chapitre 101 ; comparaison intégrale à faire |
-| Keyed Data Lists and Datasets | À traduire |
-| Shell Utilities | À traduire |
-| GUuid | À traduire |
-| Unicode | À traduire |
-| Version Information | À traduire |
-| Deprecated Thread API | À traduire |
+- Building GLib — À traduire
+- Compiling GLib Applications — À traduire
+- Cross-compiling the GLib package — À traduire
+- Running GLib Applications — À traduire
+- Writing GLib Applications — À traduire
+- Support and Bug Reports — À traduire
+- GVariant Format Strings — À traduire
+- GVariant Text Format — À traduire
+- Character Set Conversions — À traduire
+- Internationalization — À traduire
+- String Utilities — À traduire
+- Basic Types — À traduire
+- Macros — À traduire
+- Conversion Macros — À traduire
+- Automatic Cleanup — À traduire
+- Memory Allocation — À traduire
+- Memory Slices — À traduire
+- Error Reporting — À traduire
+- Message Logging — À traduire
+- Warnings and Assertions — À traduire
+- File Utilities — À traduire
+- Hostname Utilities — À traduire
+- Miscellaneous Utilities — À traduire
+- The Main Event Loop — Partiellement couvert par les chapitres existants ; comparaison intégrale à faire
+- Reference Counting — À traduire
+- Testing Framework — À traduire
+- Atomic Operations — À traduire
+- Bounds-checking Integer Arithmetic — À traduire
+- Threads — À traduire
+- Spawning Processes — À traduire
+- Random Numbers — À traduire
+- Numerical Definitions — À traduire
+- Simple XML Subset Parser — À traduire
+- Base64 Encoding — À traduire
+- Commandline Option Parser — À traduire
+- Data Structures — Partiellement couvert par le chapitre 101 ; comparaison intégrale à faire
+- Keyed Data Lists and Datasets — À traduire
+- Shell Utilities — À traduire
+- GUuid — À traduire
+- Unicode — À traduire
+- Version Information — À traduire
+- Deprecated Thread API — À traduire
 
 Les états « partiellement couvert » ne sont pas comptés comme traductions terminées.
 
@@ -83,17 +81,15 @@ Les états « partiellement couvert » ne sont pas comptés comme traductions te
 
 ### Guides et pages thématiques repérés
 
-| Page source | État |
-| --- | --- |
-| Type System Concepts | Partiellement couvert par les chapitres 94 à 96 ; comparaison intégrale à faire |
-| GObject Tutorial | À traduire |
-| Types | À traduire |
-| Signals | Partiellement couvert par les chapitres 98 et 99 ; comparaison intégrale à faire |
-| Floating References | À traduire |
-| Boxed Types | À traduire |
-| Enumeration Types | À traduire |
-| Generic Value Container | À traduire |
-| Value Collection | À traduire |
+- Type System Concepts — Partiellement couvert par les chapitres 94 à 96 ; comparaison intégrale à faire
+- GObject Tutorial — À traduire
+- Types — À traduire
+- Signals — Partiellement couvert par les chapitres 98 et 99 ; comparaison intégrale à faire
+- Floating References — À traduire
+- Boxed Types — À traduire
+- Enumeration Types — À traduire
+- Generic Value Container — À traduire
+- Value Collection — À traduire
 
 Les chapitres 97 à 100 couvrent aussi des sujets ciblés, mais ne permettent pas de marquer ces pages sources entières comme traduites.
 
@@ -106,27 +102,25 @@ Les chapitres 97 à 100 couvrent aussi des sujets ciblés, mais ne permettent pa
 
 ### Pages thématiques repérées
 
-| Page source | État |
-| --- | --- |
-| Overview | À relire |
-| File Attributes | À traduire |
-| TLS Overview | À traduire |
-| GIOError | À traduire |
-| Pollable Utility Functions | À traduire |
-| D-Bus Error Handling | À traduire |
-| D-Bus Introspection Data | À traduire |
-| D-Bus Name Owning | À traduire |
-| D-Bus Name Watching | À traduire |
-| D-Bus Utilities | À traduire |
-| GMenuModel Exporter | À traduire |
-| gnetworking.h | À traduire |
-| Migrating to GDBus | À traduire |
-| Migrating from GConf to GSettings | À traduire |
-| Migrating from GnomeVFS to GIO | À traduire |
-| Migrating from POSIX to GIO | À traduire |
-| GIOScheduler | À traduire |
-| Content Types | À traduire |
-| Classes Hierarchy | À traduire |
+- Overview — À relire
+- File Attributes — À traduire
+- TLS Overview — À traduire
+- GIOError — À traduire
+- Pollable Utility Functions — À traduire
+- D-Bus Error Handling — À traduire
+- D-Bus Introspection Data — À traduire
+- D-Bus Name Owning — À traduire
+- D-Bus Name Watching — À traduire
+- D-Bus Utilities — À traduire
+- GMenuModel Exporter — À traduire
+- gnetworking.h — À traduire
+- Migrating to GDBus — À traduire
+- Migrating from GConf to GSettings — À traduire
+- Migrating from GnomeVFS to GIO — À traduire
+- Migrating from POSIX to GIO — À traduire
+- GIOScheduler — À traduire
+- Content Types — À traduire
+- Classes Hierarchy — À traduire
 
 La liste des classes, structures, énumérations, fonctions, macros et constantes de GIO doit être extraite intégralement depuis l'index API.
 
