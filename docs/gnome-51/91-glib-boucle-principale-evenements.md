@@ -1,6 +1,6 @@
 # GLib 2.91 : boucle principale d’événements
 
-<text color="secondary">Traduction française de la page officielle « The Main Event Loop » — GLib 2.91.0, API 2.0.</text>
+*Traduction française de la page officielle « The Main Event Loop » — GLib 2.91.0, API 2.0.*
 
 Source : [GLib — The Main Event Loop](https://docs.gtk.org/glib/main-loop.html). Documentation générée par gi-docgen à partir du projet GLib. La page source indique la version de bibliothèque 2.91.0. Vérifier les notices et la licence du fichier source dans le dépôt amont avant toute redistribution de cette traduction.
 
@@ -86,7 +86,7 @@ Cette seconde méthode comporte toutefois une limite importante : si la boucle p
 
 `GMainContext` est un concept complexe, qui peut être particulièrement intimidant pour les développeurs qui découvrent GLib. Une mauvaise utilisation de `GMainContext` provoque malheureusement des bogues parfois difficiles à diagnostiquer.
 
-Le tutoriel officiel consacré aux contextes principaux fournit des conseils importants aux développeurs qui utilisent `GMainContext`. Il est vivement recommandé de le lire, en particulier sa section [Utiliser GMainContext dans une bibliothèque](https://developer.gnome.org/documentation/tutorials/main-contexts.html), qui décrit plusieurs pièges que les auteurs de bibliothèques doivent éviter.
+Le tutoriel officiel consacré aux contextes principaux fournit des conseils importants aux développeurs qui utilisent `GMainContext`. Il est vivement recommandé de le lire, en particulier sa section [Utiliser GMainContext dans une bibliothèque](https://developer.gnome.org/documentation/tutorials/main-contexts.html#using-gmaincontext-in-a-library), qui décrit plusieurs pièges que les auteurs de bibliothèques doivent éviter.
 
 ## Références API associées
 
