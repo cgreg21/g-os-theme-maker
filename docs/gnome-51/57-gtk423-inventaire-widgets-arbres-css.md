@@ -251,19 +251,17 @@ Le nœud principal est `scrolledwindow`. Il reçoit `.frame` lorsque `has-frame`
 
 ## 8. Matrice de repérage rapide
 
-| Famille | Nœud à rechercher en premier | Attention |
-|---|---|---|
-| Bouton | `button` | Classes de rôle et de contenu |
-| Bouton bascule | `button.toggle` | État actif distinct du rôle |
-| Interrupteur | `switch` | Images et slider enfants |
-| Champ texte | `entry` | Icônes et progression conditionnelles |
-| Vue texte | `textview.view` | Sélection et pré-édition |
-| Curseur | `scale` | Trough, slider, fill, marks |
-| Liste virtuelle | `listview` | Lignes créées par factory |
-| Barre d'en-tête | `headerbar` | Zones start/end et titre |
-| Fenêtre | `window.background` | CSD/SSD et états de fenêtre |
-| Popover | `popover.background` | Contenu et flèche spécifiques |
-| Zone défilante | `scrolledwindow` | Barres et états overlay |
+- **Bouton** — `button` : vérifier les classes de rôle et de contenu.
+- **Bouton bascule** — `button.toggle` : distinguer l'état actif du rôle.
+- **Interrupteur** — `switch` : inspecter les images et le curseur enfants.
+- **Champ texte** — `entry` : tenir compte des icônes et de la progression conditionnelles.
+- **Vue texte** — `textview.view` : distinguer sélection et pré-édition.
+- **Curseur** — `scale` : inspecter `trough`, `slider`, `fill` et les repères.
+- **Liste virtuelle** — `listview` : les lignes sont créées par une factory.
+- **Barre d'en-tête** — `headerbar` : distinguer les zones start/end et le titre.
+- **Fenêtre** — `window.background` : vérifier CSD/SSD et les états de fenêtre.
+- **Popover** — `popover.background` : traiter séparément le contenu et la flèche.
+- **Zone défilante** — `scrolledwindow` : vérifier les barres et les états overlay.
 
 Cette matrice est un index de départ, pas une spécification complète de chaque widget.
 
