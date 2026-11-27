@@ -69,6 +69,7 @@ Le Shell utilise St et Clutter, pas GTK. Pour un sélecteur, confirmez toujours 
 - [GNOME Shell 51 : tests de compatibilité des extensions et de leurs styles](61-tests-compatibilite-extensions-shell-51.md)
 - [GNOME Shell 51 : tests de non-régression du cycle de vie des extensions](62-tests-non-regression-cycle-vie-extensions.md)
 - [GNOME Shell 51 : tests de performance et de stabilité des extensions](63-tests-performance-stabilite-extensions.md)
+- [GNOME Shell 51 : tests d’accessibilité et de qualité d’usage des extensions](64-tests-accessibilite-extensions-shell.md)
 
 GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut charger ses propres styles ou dessiner certains composants sans exposer de sélecteur utilisable par un thème global.
 
@@ -97,7 +98,7 @@ GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut ch
 
 Les paramètres GSettings ne sont pas des propriétés CSS. Les extensions peuvent ajouter leurs propres acteurs et feuilles de style. GDM et les décorations système sont des cibles distinctes du thème utilisateur.
 
-Pour les extensions, suivez un ordre progressif : le chapitre 07 présente leur rôle, leur cycle de vie et leur diagnostic ; le chapitre 29 détaille le développement d'une extension complète ; le chapitre 39 traite spécifiquement de la thématisation des extensions existantes. Les chapitres 61 à 63 complètent ce parcours par les tests de compatibilité, de cycle de vie, de performance et de stabilité.
+Pour les extensions, suivez un ordre progressif : le chapitre 07 présente leur rôle, leur cycle de vie et leur diagnostic ; le chapitre 29 détaille le développement d'une extension complète ; le chapitre 39 traite spécifiquement de la thématisation des extensions existantes. Les chapitres 61 à 64 complètent ce parcours par les tests de compatibilité, de cycle de vie, de performance, de stabilité et d’accessibilité.
 
 ## 6. Effets visuels avancés et rendu
 
