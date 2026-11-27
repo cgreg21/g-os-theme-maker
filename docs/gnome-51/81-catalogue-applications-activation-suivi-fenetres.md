@@ -17,7 +17,7 @@ Ne confondez pas ces objets avec `Gio.AppInfo`. Cette interface décrit une appl
 Le catalogue est accessible depuis l'objet global de Shell. Pour une extension, utilisez le module `Main` déjà chargé par GNOME Shell :
 
 ```js
-import * as Main from 'resource:///org/gnome/shell/ui/main.js';
+import Shell from 'gi://Shell';
 
 const appSystem = Shell.Global.get().get_app_system();
 const app = appSystem.lookup_app('org.gnome.Nautilus.desktop');
