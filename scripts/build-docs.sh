@@ -35,6 +35,7 @@ SOURCE_FILES=(
   docs/gnome-51/42-gtk-css-variables-requetes-media.md
   docs/gnome-51/55-gtk423-libadwaita110-nouveautes-thematisation.md
   docs/gnome-51/56-gtk423-arbres-css-selecteurs-etats-widgets.md
+  docs/gnome-51/57-gtk423-inventaire-widgets-arbres-css.md
   docs/gnome-51/06-icones-curseurs-polices-fonds.md
   docs/gnome-51/22-ressources-icones-curseurs-polices-fonds-sons.md
   docs/gnome-51/32-themes-icones-freedesktop-detail.md
