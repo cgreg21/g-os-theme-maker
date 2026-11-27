@@ -14,6 +14,7 @@ SOURCE_FILES=(
   docs/gnome-51/95-gobject-systeme-types-partie-2.md
   docs/gnome-51/96-gobject-classe-base-construction-gestion-memoire.md
   docs/gnome-51/97-gobject-proprietes-param-spec-notifications.md
+  docs/gnome-51/98-gobject-closures-systeme-signaux.md
   docs/gnome-51/00-bien-demarrer.md
   docs/gnome-51/01-architecture.md
   docs/gnome-51/01-creer-premier-theme.md
