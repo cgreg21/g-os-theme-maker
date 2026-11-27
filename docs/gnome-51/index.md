@@ -17,6 +17,7 @@ Les cibles sont distinguées explicitement : GNOME Shell 51.0, GTK 3.24, GTK 4 e
 - [Chaînes de format GVariant](109-glib-gvariant-format-strings.md)
 - [Format texte de GVariant](110-glib-gvariant-text-format.md)
 - [Conversions de jeux de caractères dans GLib](111-glib-conversions-ensembles-caracteres.md)
+- [Internationalisation de GLib](112-glib-internationalisation.md)
 
 - [Roadmap de traduction exhaustive de la documentation GNOME](roadmap-traduction-integrale.md)
 - [GLib 2.91 : boucle principale d’événements](91-glib-boucle-principale-evenements.md)
