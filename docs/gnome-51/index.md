@@ -8,6 +8,7 @@ Les cibles sont distinguées explicitement : GNOME Shell 51.0, GTK 3.24, GTK 4 e
 - [GLib 2.91 : boucle principale d’événements](91-glib-boucle-principale-evenements.md)
 - [GLib : contextes principaux, threads et tâches asynchrones](92-glib-contextes-principaux-threads-taches.md)
 - [GIO 2.91 : présentation générale](93-gio-presentation-generale.md)
+- [GObject 2.91 : notions du système de types — première partie](94-gobject-systeme-types-partie-1.md)
 
 - [Périmètre et méthode de traduction intégrale de la documentation GNOME](90-traduction-integrale-plateforme-gnome.md)
 
