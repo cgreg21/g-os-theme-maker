@@ -1,10 +1,12 @@
 # Inventaire initial — GLib, GObject, GIO et GModule
 
 > État : inventaire de départ, non exhaustif au niveau de chaque symbole API.  
-> Corpus observé : documentation gi-docgen 2.91.0, sauf indication contraire.  
+> Versions observées sur les pages d'accueil : GLib 2.91.0, GObject 2.91.0, GIO 2.91.0 et GModule 2.90.0. Les pages individuelles peuvent afficher une autre version ; relever la version de chaque page, sans l'hériter de la page d'accueil.  
 > Licence affichée par les espaces GLib : LGPL-2.1-or-later. Vérifier les notices et exceptions propres à chaque fichier avant toute redistribution.
 
 ## Méthode de comptage
+
+La version de bibliothèque n'est pas uniforme sur l'ensemble d'un espace documentaire : plusieurs pages GLib sont générées en 2.90.0 tandis que d'autres affichent 2.91.0. La page d'accueil GModule affiche 2.90.0, alors que certaines pages API GModule affichent 2.91.0. Le numéro de namespace API (`2.0`) et la version de bibliothèque (`2.90.0`, `2.91.0`, etc.) sont deux métadonnées distinctes. La version doit donc être enregistrée page par page.
 
 Les pages d'index ci-dessous regroupent des centaines de pages de types et de symboles. Elles sont des portes d'entrée, pas des pages traduites. Les entrées « API » restent à décomposer en une ligne par page concrète (classe, structure, fonction, méthode, propriété, signal, énumération, macro, constante, etc.).
 
@@ -29,7 +31,7 @@ Aucun total de pages ni pourcentage de traduction n'est publié à ce stade : il
 ### Guides et pages thématiques repérés
 
 - Building GLib — À traduire
-- Compiling GLib Applications — À traduire
+- Compiling GLib Applications — traduction française au chapitre 103, à relire
 - Cross-compiling the GLib package — À traduire
 - Running GLib Applications — À traduire
 - Writing GLib Applications — À traduire
@@ -124,7 +126,7 @@ Les chapitres 97 à 100 couvrent aussi des sujets ciblés, mais ne permettent pa
 
 La liste des classes, structures, énumérations, fonctions, macros et constantes de GIO doit être extraite intégralement depuis l'index API.
 
-## GModule — 2.91.0
+## GModule — 2.90.0 (page d'accueil)
 
 - Namespace API : [GModule – 2.0](https://docs.gtk.org/gmodule/) — **À décomposer**.
 - Guide : [Dynamic Loading of Modules](https://docs.gtk.org/gmodule/modules.html) — **À traduire**.
