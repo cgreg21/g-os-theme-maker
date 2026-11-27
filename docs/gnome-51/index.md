@@ -117,6 +117,7 @@ GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut ch
 - [GNOME Shell 51 : thèmes d’icônes, résolution et rendu dans le Shell](86-themes-icones-resolution-rendu-shell.md)
 - [GNOME Shell 51 : icônes symboliques, couleurs, contraste et états visuels](87-icones-symboliques-couleurs-contraste-etats.md)
 - [GNOME Shell 51 : icônes d’applications, emblèmes et badges](88-icones-applications-emblemes-badges.md)
+- [GNOME Shell 51 : animations, transitions et effets visuels des icônes](89-animations-transitions-effets-icones.md)
 - [Thèmes GNOME et applications Flatpak](37-flatpak-themes-sandbox.md)
 - [Accessibilité, mouvement, langue et densité](08-accessibilite.md)
 
