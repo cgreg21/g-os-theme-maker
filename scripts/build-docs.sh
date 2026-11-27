@@ -18,6 +18,7 @@ SOURCE_FILES=(
   docs/gnome-51/99-gobject-api-avancee-signaux-diagnostic.md
   docs/gnome-51/100-gmodule-chargement-dynamique-gtypemodule.md
   docs/gnome-51/101-glib-structures-donnees-collections.md
+  docs/gnome-51/roadmap-traduction-integrale.md
   docs/gnome-51/00-bien-demarrer.md
   docs/gnome-51/01-architecture.md
   docs/gnome-51/01-creer-premier-theme.md
