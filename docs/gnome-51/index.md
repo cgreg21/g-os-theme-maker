@@ -6,6 +6,7 @@ Les cibles sont distinguées explicitement : GNOME Shell 51.0, GTK 3.24, GTK 4 e
 
 ## Documentation officielle de la plateforme GNOME
 - [GLib 2.91 : boucle principale d’événements](91-glib-boucle-principale-evenements.md)
+- [GLib : contextes principaux, threads et tâches asynchrones](92-glib-contextes-principaux-threads-taches.md)
 
 - [Périmètre et méthode de traduction intégrale de la documentation GNOME](90-traduction-integrale-plateforme-gnome.md)
 
