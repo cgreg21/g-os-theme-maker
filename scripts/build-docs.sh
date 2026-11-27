@@ -28,6 +28,7 @@ SOURCE_FILES=(
   docs/gnome-51/107-glib-compilation-bibliotheque.md
   docs/gnome-51/108-glib-support-bug-reports.md
   docs/gnome-51/109-glib-gvariant-format-strings.md
+  docs/gnome-51/110-glib-gvariant-text-format.md
   docs/gnome-51/00-bien-demarrer.md
   docs/gnome-51/01-architecture.md
   docs/gnome-51/01-creer-premier-theme.md
