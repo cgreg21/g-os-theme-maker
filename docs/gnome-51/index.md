@@ -13,6 +13,7 @@ Les cibles sont distinguées explicitement : GNOME Shell 51.0, GTK 3.24, GTK 4 e
 - [GObject 2.91 : classe de base, construction et gestion mémoire](96-gobject-classe-base-construction-gestion-memoire.md)
 - [GObject 2.91 : propriétés, GParamSpec et notifications](97-gobject-proprietes-param-spec-notifications.md)
 - [GObject 2.91 : closures et système de signaux](98-gobject-closures-systeme-signaux.md)
+- [GObject 2.91 : API avancée des signaux et diagnostic](99-gobject-api-avancee-signaux-diagnostic.md)
 
 - [Périmètre et méthode de traduction intégrale de la documentation GNOME](90-traduction-integrale-plateforme-gnome.md)
 
