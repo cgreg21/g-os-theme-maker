@@ -37,6 +37,7 @@ SOURCE_FILES=(
   docs/gnome-51/56-gtk423-arbres-css-selecteurs-etats-widgets.md
   docs/gnome-51/57-gtk423-inventaire-widgets-arbres-css.md
   docs/gnome-51/58-gtk-inspector-diagnostic-css-tests-visuels.md
+  docs/gnome-51/59-automatisation-tests-themes-gtk.md
   docs/gnome-51/06-icones-curseurs-polices-fonds.md
   docs/gnome-51/22-ressources-icones-curseurs-polices-fonds-sons.md
   docs/gnome-51/32-themes-icones-freedesktop-detail.md
