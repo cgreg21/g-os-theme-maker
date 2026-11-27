@@ -37,7 +37,7 @@ Les pages individuelles peuvent afficher une version différente. La page « Wri
 - Cross-compiling the GLib package — traduction intégrale au chapitre 105, à relire (page source : 2.91.0)
 - Running GLib Applications — traduction intégrale au chapitre 106, à relire (page source : 2.91.0)
 - Writing GLib Applications — traduction intégrale au chapitre 104, à relire (page source : 2.90.0)
-- Support and Bug Reports — À traduire
+- Support and Bug Reports — traduction intégrale au chapitre 108, à relire (page source : 2.91.0)
 - GVariant Format Strings — À traduire
 - GVariant Text Format — À traduire
 - Character Set Conversions — À traduire

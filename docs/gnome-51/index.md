@@ -13,6 +13,7 @@ Les cibles sont distinguées explicitement : GNOME Shell 51.0, GTK 3.24, GTK 4 e
 - [Compiler GLib pour une autre architecture](105-glib-compilation-croisee.md)
 - [Exécuter et déboguer des applications GLib](106-glib-execution-applications.md)
 - [Compiler GLib](107-glib-compilation-bibliotheque.md)
+- [Assistance et signalement des problèmes GLib](108-glib-support-bug-reports.md)
 
 - [Roadmap de traduction exhaustive de la documentation GNOME](roadmap-traduction-integrale.md)
 - [GLib 2.91 : boucle principale d’événements](91-glib-boucle-principale-evenements.md)
