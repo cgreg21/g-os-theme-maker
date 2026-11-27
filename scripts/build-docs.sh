@@ -43,6 +43,7 @@ SOURCE_FILES=(
   docs/gnome-51/62-tests-non-regression-cycle-vie-extensions.md
   docs/gnome-51/63-tests-performance-stabilite-extensions.md
   docs/gnome-51/64-tests-accessibilite-extensions-shell.md
+  docs/gnome-51/65-securite-robustesse-extensions-shell.md
   docs/gnome-51/06-icones-curseurs-polices-fonds.md
   docs/gnome-51/22-ressources-icones-curseurs-polices-fonds-sons.md
   docs/gnome-51/32-themes-icones-freedesktop-detail.md
