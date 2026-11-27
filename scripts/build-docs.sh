@@ -63,6 +63,7 @@ SOURCE_FILES=(
   docs/gnome-51/82-actions-desktop-dbus-menus-contextuels-lanceurs.md
   docs/gnome-51/83-dash-favoris-lanceurs-vue-activites.md
   docs/gnome-51/84-dossiers-applications-categories-grille.md
+  docs/gnome-51/85-fichiers-desktop-visibilite-decouverte-applications.md
   docs/gnome-51/06-icones-curseurs-polices-fonds.md
   docs/gnome-51/22-ressources-icones-curseurs-polices-fonds-sons.md
   docs/gnome-51/32-themes-icones-freedesktop-detail.md
