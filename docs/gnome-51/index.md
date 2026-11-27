@@ -5,6 +5,7 @@ Ce manuel accompagne un débutant depuis ses premières notions jusqu'à la cré
 Les cibles sont distinguées explicitement : GNOME Shell 51.0, GTK 3.24, GTK 4 et Libadwaita. Les applications Qt, Electron et Flatpak sont abordées pour expliquer les frontières de la thématisation. Les sélecteurs internes du Shell et les détails CSS des widgets peuvent changer : les sources de la version testée restent la référence.
 
 ## Documentation officielle de la plateforme GNOME
+- [GLib 2.91 : boucle principale d’événements](91-glib-boucle-principale-evenements.md)
 
 - [Périmètre et méthode de traduction intégrale de la documentation GNOME](90-traduction-integrale-plateforme-gnome.md)
 
