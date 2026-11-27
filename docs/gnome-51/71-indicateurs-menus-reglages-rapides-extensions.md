@@ -202,7 +202,7 @@ Ne transmettez pas une information uniquement par la couleur ou par une icône a
 
 ## 9. CSS des composants d'extension
 
-Donnez à vos acteurs des classes spécifiques. Ne stylisez pas globalement `button`, ` St.Button` ou `label` depuis la feuille de style de l'extension : une règle trop large peut modifier d'autres menus et composants du Shell.
+Donnez à vos acteurs des classes spécifiques. Ne stylisez pas globalement `button`, `St.Button` ou `label` depuis la feuille de style de l'extension : une règle trop large peut modifier d'autres menus et composants du Shell.
 
 Exemple :
 
