@@ -40,7 +40,7 @@ Les pages individuelles peuvent afficher une version différente. La page « Wri
 - Support and Bug Reports — traduction intégrale au chapitre 108, à relire (page source : 2.91.0)
 - GVariant Format Strings — traduction française au chapitre 109, à relire (page source : 2.91.0)
 - GVariant Text Format — traduction française au chapitre 110, à relire (page source : 2.91.0)
-- Character Set Conversions — À traduire
+- Character Set Conversions — traduction française au chapitre 111, à relire (page source : 2.90.0)
 - Internationalization — À traduire
 - String Utilities — À traduire
 - Basic Types — À traduire
