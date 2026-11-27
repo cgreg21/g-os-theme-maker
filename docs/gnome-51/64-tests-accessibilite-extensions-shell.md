@@ -253,4 +253,4 @@ Documentez les limitations de la plateforme séparément des défauts de l’ext
 - [Accerciser : outil d’inspection de l’accessibilité](https://wiki.gnome.org/Apps/Accerciser)
 - [GTK 4 : documentation de l’accessibilité](https://gnome.pages.gitlab.gnome.org/gtk/gtk4/section-accessibility.html)
 
-La qualité d’accessibilité ne se résume pas à une propriété technique. Elle se vérifie en parcourant les fonctions réelles avec les modes d’entrée et les technologies d’assistance concernés.
+La qualité d’accessibilité ne se résume pas à une propriété technique. Elle se vérifie en parcourant les fonctions réelles avec les modes d’entrée et les technologies d’assistance concernés. Les captures d’écran et les tests purement visuels complètent ces vérifications, mais ne peuvent pas remplacer un parcours au clavier ni un test avec Orca.
