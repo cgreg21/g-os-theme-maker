@@ -70,6 +70,7 @@ Le Shell utilise St et Clutter, pas GTK. Pour un sélecteur, confirmez toujours 
 - [GNOME Shell 51 : tests de non-régression du cycle de vie des extensions](62-tests-non-regression-cycle-vie-extensions.md)
 - [GNOME Shell 51 : tests de performance et de stabilité des extensions](63-tests-performance-stabilite-extensions.md)
 - [GNOME Shell 51 : tests d’accessibilité et de qualité d’usage des extensions](64-tests-accessibilite-extensions-shell.md)
+- [GNOME Shell 51 : sécurité et robustesse des extensions](65-securite-robustesse-extensions-shell.md)
 
 GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut charger ses propres styles ou dessiner certains composants sans exposer de sélecteur utilisable par un thème global.
 
