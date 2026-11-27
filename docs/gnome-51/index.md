@@ -115,6 +115,7 @@ GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut ch
 - [GNOME Shell 51 : dossiers d’applications, catégories et organisation de la grille](84-dossiers-applications-categories-grille.md)
 - [GNOME Shell 51 : fichiers desktop, visibilité et découverte des applications](85-fichiers-desktop-visibilite-decouverte-applications.md)
 - [GNOME Shell 51 : thèmes d’icônes, résolution et rendu dans le Shell](86-themes-icones-resolution-rendu-shell.md)
+- [GNOME Shell 51 : icônes symboliques, couleurs, contraste et états visuels](87-icones-symboliques-couleurs-contraste-etats.md)
 - [Thèmes GNOME et applications Flatpak](37-flatpak-themes-sandbox.md)
 - [Accessibilité, mouvement, langue et densité](08-accessibilite.md)
 
