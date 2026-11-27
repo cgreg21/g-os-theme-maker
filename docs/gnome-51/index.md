@@ -66,6 +66,7 @@ Le Shell utilise St et Clutter, pas GTK. Pour un sélecteur, confirmez toujours 
 - [GTK Inspector : diagnostic CSS et tests visuels reproductibles](58-gtk-inspector-diagnostic-css-tests-visuels.md)
 - [GTK 4.23 : automatisation des tests de thèmes](59-automatisation-tests-themes-gtk.md)
 - [GNOME Shell 51 : tests automatisés du moteur CSS St](60-tests-automatises-theme-gnome-shell-st.md)
+- [GNOME Shell 51 : tests de compatibilité des extensions et de leurs styles](61-tests-compatibilite-extensions-shell-51.md)
 
 GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut charger ses propres styles ou dessiner certains composants sans exposer de sélecteur utilisable par un thème global.
 
