@@ -15,6 +15,7 @@ Les cibles sont distinguées explicitement : GNOME Shell 51.0, GTK 3.24, GTK 4 e
 - [GObject 2.91 : closures et système de signaux](98-gobject-closures-systeme-signaux.md)
 - [GObject 2.91 : API avancée des signaux et diagnostic](99-gobject-api-avancee-signaux-diagnostic.md)
 - [GLib et GObject 2.91 : chargement dynamique avec GModule et GTypeModule](100-gmodule-chargement-dynamique-gtypemodule.md)
+- [GLib 2.91 : structures de données et collections](101-glib-structures-donnees-collections.md)
 
 - [Périmètre et méthode de traduction intégrale de la documentation GNOME](90-traduction-integrale-plateforme-gnome.md)
 
