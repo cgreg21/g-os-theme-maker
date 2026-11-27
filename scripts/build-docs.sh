@@ -23,6 +23,7 @@ SOURCE_FILES=(
   docs/gnome-51/102-gi-docgen-inventaire-api.md
   docs/gnome-51/103-glib-compilation-applications.md
   docs/gnome-51/104-glib-ecriture-applications.md
+  docs/gnome-51/105-glib-compilation-croisee.md
   docs/gnome-51/00-bien-demarrer.md
   docs/gnome-51/01-architecture.md
   docs/gnome-51/01-creer-premier-theme.md
