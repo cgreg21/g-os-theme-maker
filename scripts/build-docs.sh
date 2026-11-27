@@ -7,6 +7,7 @@ cd "$ROOT"
 SOURCE_FILES=(
   docs/gnome-51/index.md
   docs/gnome-51/90-traduction-integrale-plateforme-gnome.md
+  docs/gnome-51/91-glib-boucle-principale-evenements.md
   docs/gnome-51/00-bien-demarrer.md
   docs/gnome-51/01-architecture.md
   docs/gnome-51/01-creer-premier-theme.md
