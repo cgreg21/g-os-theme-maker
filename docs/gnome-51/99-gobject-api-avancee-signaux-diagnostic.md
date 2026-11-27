@@ -28,9 +28,10 @@ guint signal_id;
 type = viewer_file_get_type ();
 
 /* La classe doit avoir été initialisée. */
-g_type_class_ref (type);
+GTypeClass *klass = g_type_class_ref (type);
 
 signal_id = g_signal_lookup ("changed", type);
+g_type_class_unref (klass);
 if (signal_id == 0) {
   g_warning ("Le signal changed n'existe pas");
 }
