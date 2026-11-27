@@ -102,6 +102,7 @@ GTK 3, GTK 4 et Libadwaita ne sont pas interchangeables. Une application peut ch
 - [GNOME Shell 51 : indicateurs, menus et réglages rapides des extensions](71-indicateurs-menus-reglages-rapides-extensions.md)
 - [GNOME Shell 51 : D-Bus, services et communication interprocessus](72-dbus-services-communication-interprocessus-extensions.md)
 - [GNOME Shell 51 : fournisseurs de recherche et intégration de la vue Activités](73-fournisseurs-recherche-vue-activites-extensions.md)
+- [GNOME Shell 51 : conception des préférences GTK 4 et Libadwaita](74-conception-preferences-gtk4-libadwaita.md)
 - [Thèmes GNOME et applications Flatpak](37-flatpak-themes-sandbox.md)
 - [Accessibilité, mouvement, langue et densité](08-accessibilite.md)
 
