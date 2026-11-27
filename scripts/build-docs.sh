@@ -25,6 +25,7 @@ SOURCE_FILES=(
   docs/gnome-51/104-glib-ecriture-applications.md
   docs/gnome-51/105-glib-compilation-croisee.md
   docs/gnome-51/106-glib-execution-applications.md
+  docs/gnome-51/107-glib-compilation-bibliotheque.md
   docs/gnome-51/00-bien-demarrer.md
   docs/gnome-51/01-architecture.md
   docs/gnome-51/01-creer-premier-theme.md
