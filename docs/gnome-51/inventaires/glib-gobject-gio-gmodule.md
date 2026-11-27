@@ -35,7 +35,7 @@ Les pages individuelles peuvent afficher une version différente. La page « Wri
 - Building GLib — À traduire
 - Compiling GLib Applications — traduction française au chapitre 103, à relire
 - Cross-compiling the GLib package — traduction intégrale au chapitre 105, à relire (page source : 2.91.0)
-- Running GLib Applications — À traduire
+- Running GLib Applications — traduction intégrale au chapitre 106, à relire (page source : 2.91.0)
 - Writing GLib Applications — traduction intégrale au chapitre 104, à relire (page source : 2.90.0)
 - Support and Bug Reports — À traduire
 - GVariant Format Strings — À traduire
