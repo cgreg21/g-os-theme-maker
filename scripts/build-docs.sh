@@ -57,6 +57,7 @@ SOURCE_FILES=(
   docs/gnome-51/76-gestes-controleurs-evenements-interactions-tactiles.md
   docs/gnome-51/77-gestion-fenetres-espaces-travail-extensions.md
   docs/gnome-51/78-moniteurs-geometrie-changements-affichage-extensions.md
+  docs/gnome-51/79-notifications-message-tray-centre-notifications-extensions.md
   docs/gnome-51/06-icones-curseurs-polices-fonds.md
   docs/gnome-51/22-ressources-icones-curseurs-polices-fonds-sons.md
   docs/gnome-51/32-themes-icones-freedesktop-detail.md
