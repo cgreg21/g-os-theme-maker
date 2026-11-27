@@ -70,9 +70,11 @@ Ne présentez pas directement l'identifiant technique comme libellé. Ne constru
 Pour activer une action Desktop connue, utilisez `Shell.App.launch_action()` :
 
 ```js
-const app = appSystem.lookup_app('org.gnome.Nautilus.desktop');
+function launchNewWindow(appSystem) {
+    const app = appSystem.lookup_app('org.gnome.Nautilus.desktop');
+    if (!app)
+        return;
 
-if (app) {
     const appInfo = app.get_app_info();
     const actions = appInfo?.list_actions() ?? [];
 
