@@ -6,6 +6,8 @@ Les cibles sont distinguées explicitement : GNOME Shell 51.0, GTK 3.24, GTK 4 e
 
 ## Documentation officielle de la plateforme GNOME
 
+- [Inventaire initial GLib, GObject, GIO et GModule](inventaires/glib-gobject-gio-gmodule.md)
+
 - [Roadmap de traduction exhaustive de la documentation GNOME](roadmap-traduction-integrale.md)
 - [GLib 2.91 : boucle principale d’événements](91-glib-boucle-principale-evenements.md)
 - [GLib : contextes principaux, threads et tâches asynchrones](92-glib-contextes-principaux-threads-taches.md)
