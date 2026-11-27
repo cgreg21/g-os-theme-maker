@@ -66,6 +66,7 @@ SOURCE_FILES=(
   docs/gnome-51/85-fichiers-desktop-visibilite-decouverte-applications.md
   docs/gnome-51/86-themes-icones-resolution-rendu-shell.md
   docs/gnome-51/87-icones-symboliques-couleurs-contraste-etats.md
+  docs/gnome-51/88-icones-applications-emblemes-badges.md
   docs/gnome-51/06-icones-curseurs-polices-fonds.md
   docs/gnome-51/22-ressources-icones-curseurs-polices-fonds-sons.md
   docs/gnome-51/32-themes-icones-freedesktop-detail.md
