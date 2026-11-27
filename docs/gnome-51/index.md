@@ -10,6 +10,7 @@ Les cibles sont distinguées explicitement : GNOME Shell 51.0, GTK 3.24, GTK 4 e
 - [GIO 2.91 : présentation générale](93-gio-presentation-generale.md)
 - [GObject 2.91 : notions du système de types — première partie](94-gobject-systeme-types-partie-1.md)
 - [GObject 2.91 : notions du système de types — deuxième partie](95-gobject-systeme-types-partie-2.md)
+- [GObject 2.91 : classe de base, construction et gestion mémoire](96-gobject-classe-base-construction-gestion-memoire.md)
 
 - [Périmètre et méthode de traduction intégrale de la documentation GNOME](90-traduction-integrale-plateforme-gnome.md)
 
