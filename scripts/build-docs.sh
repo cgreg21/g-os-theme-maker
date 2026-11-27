@@ -16,6 +16,7 @@ SOURCE_FILES=(
   docs/gnome-51/97-gobject-proprietes-param-spec-notifications.md
   docs/gnome-51/98-gobject-closures-systeme-signaux.md
   docs/gnome-51/99-gobject-api-avancee-signaux-diagnostic.md
+  docs/gnome-51/100-gmodule-chargement-dynamique-gtypemodule.md
   docs/gnome-51/00-bien-demarrer.md
   docs/gnome-51/01-architecture.md
   docs/gnome-51/01-creer-premier-theme.md
