@@ -90,6 +90,9 @@ Pour observer les changements du catalogue ou de l'état des applications, les s
 ```js
 import Shell from 'gi://Shell';
 
+import {Extension} from
+    'resource:///org/gnome/shell/extensions/extension.js';
+
 export default class ExampleExtension extends Extension {
     enable() {
         this._appSystem = Shell.AppSystem.get_default();
@@ -114,7 +117,7 @@ export default class ExampleExtension extends Extension {
 }
 ```
 
-Cet extrait suppose que la classe importe également `Extension) depuis le module standard des extensions. Les signaux et objets Shell sont des API internes ou de bas niveau : testez leur comportement sur GNOME Shell 51 et sur chaque version annoncée.
+L'import de `Extension` est explicite afin que l'extrait puisse être repris sans dépendance implicite. Les signaux et objets Shell sont des API internes ou de bas niveau : testez leur comportement sur GNOME Shell 51 et sur chaque version annoncée.
 
 ## 5. Favoris, applications actives et ordre du Dash
 
