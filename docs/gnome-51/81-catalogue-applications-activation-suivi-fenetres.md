@@ -14,7 +14,7 @@ Ne confondez pas ces objets avec `Gio.AppInfo`. Cette interface décrit une appl
 
 ## 2. Accéder au catalogue d'applications
 
-Le catalogue est accessible depuis l'objet global de Shell. Pour une extension, utilisez le module `Main` déjà chargé par GNOME Shell :
+Le catalogue est accessible depuis l'objet global de Shell. Importez l'espace d'introspection `Shell` dans l'extension :
 
 ```js
 import Shell from 'gi://Shell';
@@ -26,7 +26,7 @@ if (app)
     log(`Application trouvée : ${app.get_name()}`);
 ```
 
-Dans du code GJS d'extension, le symbole `Shell` doit être importé explicitement depuis l'introspection si vous utilisez cette forme. Pour limiter les dépendances aux détails internes, préférez le service déjà utilisé par votre fonctionnalité et vérifiez le module d'import correspondant à GNOME Shell 51.
+L'objet global fournit les services du Shell, tandis que `Shell.AppSystem` centralise le catalogue. Cette API appartient à GNOME Shell : ne la réutilisez pas telle quelle dans une application GJS indépendante.
 
 L'identifiant attendu est généralement le nom du fichier desktop, par exemple `org.gnome.Nautilus.desktop`. Ne le déduisez pas du nom affiché dans le menu : le nom traduit et l'identifiant technique sont deux valeurs différentes.
 
@@ -37,13 +37,12 @@ La méthode `lookup_app()` renvoie un objet `Shell.App` ou `null`. Il faut donc 
 ```js
 const app = appSystem.lookup_app('org.gnome.Nautilus.desktop');
 
-if (!app) {
+if (app) {
+    log(app.get_id());
+    log(app.get_name());
+} else {
     log('Application absente du catalogue');
-    return;
 }
-
-log(app.get_id());
-log(app.get_name());
 ```
 
 Le catalogue propose également des recherches par classe de fenêtre ou par identifiant de démarrage. Ces méthodes sont utiles pour rapprocher une fenêtre d'une entrée desktop, mais ne constituent pas une preuve absolue : certaines applications utilisent plusieurs fenêtres, des classes particulières ou des identifiants incomplets.
